@@ -5,6 +5,8 @@ We need rivet and dependencies:
 chmod +x rivet-bootstrap
 ./rivet-bootstrap
 `
+The install path is "local" relative to the current directory. Let's call it
+INSTALLPATHFROMRIVETBOOTSTRAP in the following.
 
 Further, pythia8 is needed:
 http://home.thep.lu.se/Pythia/
@@ -24,6 +26,12 @@ We link to
 * libpythia8.so
 * libHepMC.so
 
+We also need headers to Eigen3. Should be available on modern systems,
+if not, go to http://eigen.tuxfamily.org/. Eigen is header only.
+
+To update the environment, to
+`source INSTALLPATHFROMRIVETBOOTSTRAP/rivetenv.sh`
+
 To run the example, do
 `./miniapp 0.68 0.98 0.335 10000 0 0`
 
@@ -37,4 +45,11 @@ The first three arguments are the parameters, allowed ranges give in square brac
 The 4th argument is the number of events, N, to simulate. The uncertaintis roughly go as 1/sqrt(N).
 Argument 5 is a verbosity switch, i.e. 0 or 1.
 Argument 6 is a switch that writes a YODA histogram file to disk as "output.yoda" if set to 1.
+With rivet set up this file can be plotted with 
+`rivet-mkhtml output.yoda --mc-errs`.
+
+The return value of run is a 2d array of shape (2, nbins) where n bins is the total number
+of bins. The first row are the bin values, the second row are the bin errors.
+
+The experimentally measured counterpart are in datavals.txt in the repo. The format is the same.
 
