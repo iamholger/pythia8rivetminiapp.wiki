@@ -2,9 +2,9 @@ Welcome to the pythia8rivetminiapp wiki!
 
 We need rivet and dependencies:
 
-`wget https://gitlab.com/hepcedar/rivetbootstrap/raw/3.1.0/rivet-bootstrap
-chmod +x rivet-bootstrap
-./rivet-bootstrap
+`wget https://gitlab.com/hepcedar/rivetbootstrap/raw/3.1.0/rivet-bootstrap`
+`chmod +x rivet-bootstrap`
+`./rivet-bootstrap
 `
 The install path is "local" relative to the current directory. Let's call it
 INSTALLPATHFROMRIVETBOOTSTRAP in the following.
@@ -12,12 +12,11 @@ INSTALLPATHFROMRIVETBOOTSTRAP in the following.
 Further, pythia8 is needed:
 http://home.thep.lu.se/Pythia/
 
-`
-wget http://home.thep.lu.se/~torbjorn/pythia8/pythia8244.tgz
-tar xzf pythia8244.tgz
-./configure --with-hepmc=INSTALLPATHFROMRIVETBOOTSTRAP
-make install
-`
+`wget http://home.thep.lu.se/~torbjorn/pythia8/pythia8244.tgz`
+`tar xzf pythia8244.tgz`
+`./configure --with-hepmc=INSTALLPATHFROMRIVETBOOTSTRAP`
+`make install`
+
 
 Compilation instruction for the actual code can be taken from build.sh in this repo.
 
