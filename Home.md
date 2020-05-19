@@ -2,6 +2,7 @@ Welcome to the pythia8rivetminiapp wiki!
 
 We need rivet and dependencies:
 `wget https://gitlab.com/hepcedar/rivetbootstrap/raw/3.1.0/rivet-bootstrap
+
 chmod +x rivet-bootstrap
 ./rivet-bootstrap
 `
