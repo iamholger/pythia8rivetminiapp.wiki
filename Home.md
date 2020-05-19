@@ -3,9 +3,11 @@ Welcome to the pythia8rivetminiapp wiki!
 We need rivet and dependencies:
 
 `wget https://gitlab.com/hepcedar/rivetbootstrap/raw/3.1.0/rivet-bootstrap`
+
 `chmod +x rivet-bootstrap`
-`./rivet-bootstrap
-`
+
+`./rivet-bootstrap`
+
 The install path is "local" relative to the current directory. Let's call it
 INSTALLPATHFROMRIVETBOOTSTRAP in the following.
 
@@ -13,8 +15,11 @@ Further, pythia8 is needed:
 http://home.thep.lu.se/Pythia/
 
 `wget http://home.thep.lu.se/~torbjorn/pythia8/pythia8244.tgz`
+
 `tar xzf pythia8244.tgz`
+
 `./configure --with-hepmc=INSTALLPATHFROMRIVETBOOTSTRAP`
+
 `make install`
 
 
@@ -35,7 +40,7 @@ To update the environment, to
 To run the example, do
 `./miniapp 0.68 0.98 0.335 10000 0 0`
 
-The first three arguments are the parameters, allowed ranges give in square bracket.
+The first three arguments are the parameters, allowed ranges are given in square brackets.
 (See http://home.thep.lu.se/~torbjorn/pythia81html/Fragmentation.html for details)
 
 * StringZ:aLund    [0  , 2]
