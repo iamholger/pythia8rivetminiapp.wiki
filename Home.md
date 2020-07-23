@@ -58,3 +58,20 @@ of bins. The first row are the bin values, the second row are the bin errors.
 
 The experimentally measured counterpart are in datavals.txt in the repo. The format is the same.
 
+
+## New output
+The first two columns are identical to the output of the original miniapp, i.e. what we call MC and deltaMC.
+Then we have four counters of which I think we only use the first two. They are the sum of weights, 
+sum of weight^2, sum of weight*x and sum of weight*x^2.
+The final two columns are important for normalisation and computing the area, they are binwidths and the scalefactors.
+
+In short we have the following columns:
+
+MC  deltaMC   sumW   sumW2   sumWX  sumWX2  xwidth    sf
+
+
+
+
+
+
+
